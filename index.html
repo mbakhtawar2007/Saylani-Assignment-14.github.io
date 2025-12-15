@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    // Q:3 Display this in your browser
+
+
+    <h1>Rules for naming JS variables</h1>
+    <ol>
+        <li>Variable names can only contain <strong>letters</strong>, <strong>digits</strong>,
+            <strong>underscores</strong> and <strong>$</strong>.<br>For example <code>$my_1stVariable</code>
+        </li>
+        <li>Variables must begin with a <strong>letter</strong>, <strong>_</strong> or <strong>$</strong>.<br>For
+            example <code>$name</code>, <code>_name</code> or <code>name</code></li>
+        <li>Variable names are case <strong>sensitive</strong>.</li>
+        <li>Variable names should not be JS <strong>reserved words</strong>.</li>
+    </ol>
+
+
+    <script>
+        // Q:1 Declare 3 variables in one statement.
+        var name = "Alice", age = 30, isActive = true;
+        let city = "New York", population = 8419000, isCapital = false;
+        const PI = 3.14159, MAX_SIZE = 100, APP_NAME = "My App";
+
+        // Q:2 Declare 5 legal & 5 illegal variable names (examples)
+        // Legal variable names (valid in JavaScript):
+        // 1. myVar
+        // 2. _count
+        // 3. $elem
+        // 4. total2
+        // 5. camelCase
+        let myVar = "ok", _count = 10, $elem = null, total2 = 5, camelCase = "yes";
+        console.log("Legal variables:", myVar, _count, $elem, total2, camelCase);
+
+        // Illegal variable names 
+        // 1. 5items    -> starts with a digit
+        // 2. my-var    -> contains a hyphen
+        // 3. var       -> reserved keyword
+        // 4. true      -> reserved literal
+        // 5. my var    -> contains a space
+
+
+
+    </script>
+</body>
+
+</html>
